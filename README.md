@@ -11,7 +11,7 @@
     <td width="54%" valign="middle" align="center">
       <!-- Row 1: Titles -->
       <a href="https://git.io/typing-svg">
-        <img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+SC&weight=600&size=26&pause=1200&color=4A9FD4&center=true&vCenter=true&width=460&height=55&lines=%E2%9C%A6%20Dreamer%20Returned%20%E2%9C%A6;Owner%20of%20TCYMC%20Server;Warrior%20of%20Light%20%28Eorzea%29;Hardware%20Enthusiast;Bringing%20the%20Future%20to%20Reality;Rewriting%20the%20Timeline..." alt="Dreamer Returned" />
+        <img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+SC&weight=600&size=26&pause=1200&color=4A9FD4&center=true&vCenter=true&width=460&height=55&lines=%E2%9C%A6%20Dreamer%20Returned%20%E2%9C%A6;Owner%20of%20%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%20Server;Warrior%20of%20Light%20%28Eorzea%29;Hardware%20Enthusiast;Bringing%20the%20Future%20to%20Reality;Rewriting%20the%20Timeline..." alt="Dreamer Returned" />
       </a>
       <br/><br/>
       <!-- Code snippet -->
