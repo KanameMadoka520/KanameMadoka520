@@ -69,11 +69,6 @@
       <ul>
         <li>bulai · matgo · yurri · JusticeAI</li>
       </ul>
-      <b><img src="https://api.iconify.design/lucide:pickaxe.svg?color=%234A9FD4" width="16" style="vertical-align: middle;" /> Minecraft Server Related</b>
-      <ul>
-        <li><a href="https://github.com/KanameMadoka520/TCY-Client-Updater">TCY-Client-Updater</a> —— One-click client updater</li>
-        <li><a href="https://github.com/KanameMadoka520/TCYPublishManager">TCYPublishManager</a> —— Version release workflow tool (under development)</li>
-      </ul>
       <b><img src="https://api.iconify.design/lucide:bot.svg?color=%234A9FD4" width="16" style="vertical-align: middle;" /> Koishi QQ Bot Plugins</b>
       <ul>
         <li><a href="https://github.com/KanameMadoka520/WineFox-Daily">WineFox Daily</a> —— YSM's WineFox persona</li>
