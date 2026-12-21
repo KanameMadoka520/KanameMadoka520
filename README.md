@@ -34,4 +34,83 @@
   <br/><br/>
   <sub><b>01 &nbsp;/&nbsp; ACTIVITY &amp; TELEMETRY</b></sub>
   <br/><br/>
-  <img src="
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KanameMadoka520&hide_border=false&background=ffffff&border=dceef7&ring=5eb3d6&fire=4a9fd4&currStreakNum=5c7080&currStreakLabel=4a9fd4&sideNums=5c7080&sideLabels=4a9fd4&dates=9bc4dd" width="500" />
+  <br/><br/>
+  <img src="https://raw.githubusercontent.com/KanameMadoka520/KanameMadoka520/output/isometric-calendar.svg" alt="Magic City" width="680" />
+  <br/>
+  <img src="https://raw.githubusercontent.com/KanameMadoka520/KanameMadoka520/output/github-contribution-grid-snake.svg" alt="snake animation" width="680" />
+</div>
+
+<br/>
+
+<!-- ==================== SECTION 02: ARCHIVE ==================== -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="800" />
+  <br/><br/>
+  <sub><b>02 &nbsp;/&nbsp; SELECTED WORKS &amp; ARCHIVE</b></sub>
+  <br/><br/>
+</div>
+
+<table align="center" width="820">
+  <tr>
+    <!-- LEFT COLUMN -->
+    <td width="50%" valign="top">
+      <img src="https://api.iconify.design/lucide:waves.svg?color=%234A9FD4" width="16" />&nbsp;
+      <b>Recently Launched Open Source</b>
+      <br/><br/>
+      <a href="https://github.com/KanameMadoka520/Astering"><b>Astering</b></a>&nbsp;<code>NEW</code><br/>
+      <sub>Latest open-source project.</sub>
+      <br/><br/>
+      <a href="https://github.com/KanameMadoka520/OpenWire"><b>OpenWire</b></a><br/>
+      <sub>Open-source free network monitor &amp; firewall, UI inspired by GlassWire.</sub>
+      <br/><br/>
+      <hr/>
+      <img src="https://api.iconify.design/lucide:wrench.svg?color=%234A9FD4" width="16" />&nbsp;
+      <b>Custom Forks &amp; Remasters</b>
+      <br/><br/>
+      <a href="https://github.com/KanameMadoka520/Misskey-X"><b>Misskey-X</b></a><br/>
+      <sub>Personal MC community edition.</sub>
+      <br/><br/>
+      <a href="https://github.com/KanameMadoka520/Wallos-Remastered"><b>Wallos-Remastered</b></a><br/>
+      <sub>More features / sleeker animations.</sub>
+      <br/><br/>
+      <a href="https://github.com/KanameMadoka520/uptime-kuma-remastered"><b>Uptime-Kuma Remastered</b></a><br/>
+      <sub>User-friendly enhancement.</sub>
+      <br/><br/>
+      <a href="https://github.com/KanameMadoka520/komari-cloudflared"><b>Komari-Cloudflared</b></a>&nbsp;<code>PR MERGED</code><br/>
+      <sub>Cloudflare Tunnel support panel, official PR merged, retained for personal use only.</sub>
+    </td>
+    <!-- RIGHT COLUMN -->
+    <td width="50%" valign="top">
+      <img src="https://api.iconify.design/lucide:moon.svg?color=%234A9FD4" width="16" />&nbsp;
+      <b>Secret Projects in Progress</b>
+      <br/>
+      <sub>No open-source plans yet</sub>
+      <br/><br/>
+      <kbd>&nbsp;bulai&nbsp;</kbd>&nbsp;
+      <kbd>&nbsp;matgo&nbsp;</kbd>&nbsp;
+      <kbd>&nbsp;yurri&nbsp;</kbd>&nbsp;
+      <kbd>&nbsp;JusticeAI&nbsp;</kbd>
+      <br/><br/>
+      <hr/>
+      <img src="https://api.iconify.design/lucide:bot.svg?color=%234A9FD4" width="16" />&nbsp;
+      <b>Koishi QQ Bot Plugins</b>
+      <br/><br/>
+      <a href="https://github.com/KanameMadoka520/WineFox-Daily"><b>WineFox Daily</b></a><br/>
+      <sub>YSM's WineFox persona.</sub>
+      <br/><br/>
+      <a href="https://github.com/KanameMadoka520/koishi-plugin-Enhanced-NekoAI"><b>NekoAI Plugin</b></a><br/>
+      <sub>Multi-model / xAI search / image generation.</sub>
+      <br/><br/>
+      <a href="https://github.com/KanameMadoka520/NekoAI-GUI-Manager"><b>NekoAI GUI Manager</b></a><br/>
+      <sub>Visual management companion for NekoAI.</sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- ==================== FOOTER ==================== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,50:a8d8ea,100:ffffff&height=100&section=footer&fontSize=0" width="100%" />
+</div>
